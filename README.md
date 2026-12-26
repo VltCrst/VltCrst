@@ -1,4 +1,6 @@
-## Hi there 👋
+<div align="center">
+  <img src="./VltCrstThumb.webp" width="1000"/>
+</div>
 
 <!--
 **VltCrst/VltCrst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
